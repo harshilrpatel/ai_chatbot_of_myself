@@ -177,7 +177,6 @@ This project is [MIT](LICENSE) licensed.
 **Harshil Patel**
 
 - GitHub: [@harshilrpatel](https://github.com/harshilrpatel)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile) *(Update with your actual link)*
 
 ## 🙏 Acknowledgments
 
@@ -185,13 +184,5 @@ This project is [MIT](LICENSE) licensed.
 - Gradio team for the amazing web interface framework
 - Hugging Face for free hosting of Spaces
 
-## 📧 Contact
-
-Have questions or want to connect? Feel free to reach out!
-
-- **Email**: your.email@example.com *(Update with your actual email)*
-- **Project Link**: [https://github.com/harshilrpatel/ai_chatbot_of_myself](https://github.com/harshilrpatel/ai_chatbot_of_myself)
-
----
 
 ⭐ If you found this project helpful, please give it a star!
