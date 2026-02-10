@@ -6,7 +6,7 @@ An intelligent chatbot that answers questions on my behalf by learning from my r
 
 This project creates a personalized AI assistant that can respond to questions about my professional background, skills, experience, and interests. Instead of manually answering common questions, this chatbot provides accurate, context-aware responses based on my actual information.
 
-**Try it live:** [Hugging Face Space](https://huggingface.co/spaces/YOUR_USERNAME/YOUR_SPACE_NAME) *(Update with your actual link)*
+**Try it live:** https://huggingface.co/spaces/harshilrpatel96/mebot *(Update with your actual link)*
 
 ## ✨ Features
 
