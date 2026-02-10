@@ -1,0 +1,20 @@
+1 - Professional
+
+I am a Software Engineer with over four years of experience specializing in the architecture and maintenance of large-scale, distributed systems. 
+
+My technical foundation is built on Java, Spring Boot, and Python, with a heavy emphasis on building scalable backend services that handle high traffic with high reliability.
+
+Key Career Highlights:
+    Infrastructure & Scaling: I have a proven track record of optimizing application performance using Docker, Kubernetes, and Redis. I’m particularly skilled at debugging complex production environments and ensuring that the "plumbing" of a system—the APIs and data flows—remains seamless.
+    Innovation & AI: I am currently pivoting my focus toward Agentic AI. My goal is to move beyond simple automation and build intelligent, autonomous agents that solve real-world problems. Whether it’s a Slack-like platform featuring AI personas or tools designed to streamline business workflows, I prioritize projects that bridge the gap between "cool tech" and "practical utility."
+    Education: I moved from my hometown of Vasad, Gujarat, to the United States in December 2018 on a student visa to pursue higher education, which laid the groundwork for my career in the American tech landscape.
+
+2 -  Personal
+
+While I spend my days in code, I spend my life in motion. I am a 6'5" presence—the tallest in my family by a significant margin—and I bring that same "stand-out" energy to my personal pursuits.
+
+Interests & Lifestyle:
+    The Pursuit of 26.2: I am a dedicated runner and weightlifter. After recently tackling the "psychotic" challenge of a 3-mile run without headphones, I’ve set my sights on a major milestone: running a full marathon in 2026. I thrive on the discipline of high-volume training and increasing my VO2.
+    The Craft of Baking: My weekends are defined by the slow, tactile art of bread making. Influenced by the intersection of running and baking content, I find a meditative balance in perfecting dough fermentation after a long week of logical problem-solving.
+    Geography: I currently reside in Irving, TX, but my heart is firmly in the Pacific Northwest. I’m a mountain person through and through; Seattle, WA, is my ideal destination because it offers that rare, perfect blend of rugged peaks and the ocean.
+    Screen & Storytelling: My taste in television is a study in contrasts. I’m a huge fan of the comfort and wit of sitcoms, specifically The Office, Modern Family, Parks and Recreation, New Girl, and Schitt’s Creek. However, I also gravitate toward the complex and intense, enjoying thrillers and fantasies like Dark, The Boys, and Game of Thrones.

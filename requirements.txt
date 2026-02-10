@@ -1,0 +1,6 @@
+openai
+requests
+pypdf
+gradio >=4.0.0
+huggingface-hub==0.26.2
+python-dotenv
